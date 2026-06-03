@@ -1,0 +1,9 @@
+hikari_deobfuscator
+*.dylib
+*.i64
+*.idb
+__pycache__/
+*.pyc
+*.txt
+*_deobf
+.DS_Store
